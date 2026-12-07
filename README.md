@@ -1,62 +1,33 @@
-# Medicine Stockout Early-Warning Assistant
+# Medicine Stockout Prevention — Prompt Pack
 
 ## Challenge vertical
-The Last-Mile Healthcare Crisis: Preventing Essential Medicine Stockouts Before They Happen.
+
+**The Last-Mile Healthcare Crisis: Preventing Essential Medicine Stockouts Before They Happen**
 
 ## Overview
-A prototype decision-support tool that helps authorized facility staff identify
-medicines that may need inventory review before a stockout. It explains risk
-using inventory, estimated demand, replenishment lead time, and data freshness.
 
-## Features
-- Inventory input or synthetic demo data
-- Transparent stock-risk calculations
-- Explanations for each alert
-- Warnings for stale or incomplete data
-- Human-reviewed follow-up actions
+This repository contains a collection of 500 prompts for planning, designing, implementing, and evaluating a prototype that could help authorized healthcare facility staff identify potential essential-medicine stockout risks.
 
-## How it works
-1. Validate inventory and demand inputs.
-2. Estimate days of stock remaining.
-3. Compare that estimate with replenishment lead time and a configurable buffer.
-4. Show the risk level, inputs, and reasons behind the alert.
-5. Leave operational decisions to an authorized human.
+The prompts cover requirements, inventory and forecasting logic, data quality, application design, accessibility, security, testing, documentation, and evaluation. This repository contains prompts only; it does **not** contain a working application or validated stockout-prediction model.
 
-## Technology
-[List your actual stack and important dependencies.]
+## Approach
 
-## Run locally
-[Add verified installation and run commands.]
+The prompts are organized to guide a project from initial requirements through implementation and review. They encourage transparent stock-risk calculations, explanations for alerts, explicit treatment of missing or stale data, human review of operational actions, and testing against defined cases.
 
-## Tests
-[Add the exact test command and summarize what the tests cover.]
+## How to use this repository
 
-## Demo data
-The included demo data is synthetic and is not representative of any real
-facility or medicine supply chain.
+Open `PROMPTS.md` and select prompts relevant to the stage of your project. Adapt them to your chosen tools and implementation. Review generated code and outputs, and test them before relying on them.
 
-## Assumptions
-- Inventory quantities use the units shown in the interface.
-- Demand estimates depend on the selected observation period.
-- Lead times and safety buffers vary by facility and supplier.
-- Stale or missing inputs reduce confidence and may prevent a reliable estimate.
+## Assumptions and limitations
 
-## Limitations and responsible use
-This is a prototype for inventory decision support, not a validated operational
-system. Forecasts depend on data quality and local conditions. It does not
-diagnose, prescribe, recommend patient-level substitutions, or place orders.
-Staff should verify inventory and follow local procedures before acting.
+- This repository contains prompts, not application code.
+- Any example scenarios or demo data should be treated as synthetic unless independently verified.
+- Prompts cannot guarantee prediction accuracy or operational safety.
+- Real-world performance would need to be evaluated using representative, appropriately authorized data and a clearly defined test methodology.
+- Any resulting tool should support authorized staff rather than make clinical decisions or automatically place orders.
 
-## Security and privacy
-[Describe only controls actually implemented. Do not include real patient data,
-credentials, or secrets.]
+## Repository contents
 
-## Roadmap
-- Improve data import and validation
-- Evaluate on a labeled, time-ordered dataset
-- Measure precision, recall, false alerts, and warning lead time
-- Conduct accessibility and usability testing
-- Pilot only with appropriate operational review
+- `README.md` — project description and usage notes
+- `PROMPTS.md` — the prompt collection
 
-## License
-[Choose and add a license if applicable.]
